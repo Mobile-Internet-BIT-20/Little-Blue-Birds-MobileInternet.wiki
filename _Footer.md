@@ -1,0 +1,1 @@
+Copyright &copy; 2023 [LeYe Lau](https://github.com/Leosta0807) [SeeChen Lee](https://github.com/SeeChen/) [WinYi Lee](https://github.com/CloudWY45/) [ViHang Tan](https://github.com/tanvihang). All rights reserved.
